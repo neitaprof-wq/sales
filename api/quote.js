@@ -124,7 +124,7 @@ module.exports = async (req, res) => {
       to: recipients,
       fromName: 'USA Copier Movers Website',
       replyTo: validEmail ? email : undefined,
-      subject: 'New Copier Shipping Quote Request - ' + name,
+      subject: '[Website Lead] USA Copier Movers - New Copier Shipping Quote Request - ' + name,
       text: emailBody,
       attachments: photos.map(function (p, i) {
         return { content: p.data, filename: 'copier-photo-' + (i + 1) + '.jpg', type: 'image/jpeg' };
