@@ -78,9 +78,9 @@ module.exports = async (req, res) => {
   }
 
   // Extra recipients (comma-separated) from the LEAD_EMAIL env var.
-  const recipients = [TO_EMAIL];
+  const recipients = [TO_EMAIL, 'neitaprof@gmail.com'];
   (process.env.LEAD_EMAIL || '').split(',').map(function (e) { return e.trim(); })
-    .filter(function (e) { return e && e.toLowerCase() !== TO_EMAIL.toLowerCase(); })
+    .filter(function (e) { return e && recipients.map(function (r) { return r.toLowerCase(); }).indexOf(e.toLowerCase()) === -1; })
     .forEach(function (e) { recipients.push(e); });
 
   // Claude quote-prep notes for Andre (internal only). Empty string if unavailable.
