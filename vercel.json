@@ -76,5 +76,82 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/canon-copier-shipping",
+      "destination": "/canon-copier-shipping.html",
+      "permanent": true
+    },
+    {
+      "source": "/copier-movers-virginia",
+      "destination": "/copier-movers-virginia.html",
+      "permanent": true
+    },
+    {
+      "source": "/copier-storage",
+      "destination": "/copier-storage.html",
+      "permanent": true
+    },
+    {
+      "source": "/copier-transport",
+      "destination": "/copier-transport.html",
+      "permanent": true
+    },
+    {
+      "source": "/forklift-shipping",
+      "destination": "/forklift-shipping.html",
+      "permanent": true
+    },
+    {
+      "source": "/hp-copier-shipping",
+      "destination": "/hp-copier-shipping.html",
+      "permanent": true
+    },
+    {
+      "source": "/konica-minolta-copier-shipping",
+      "destination": "/konica-minolta-copier-shipping.html",
+      "permanent": true
+    },
+    {
+      "source": "/kyocera-copier-shipping",
+      "destination": "/kyocera-copier-shipping.html",
+      "permanent": true
+    },
+    {
+      "source": "/lexmark-copier-shipping",
+      "destination": "/lexmark-copier-shipping.html",
+      "permanent": true
+    },
+    {
+      "source": "/printing-press-movers",
+      "destination": "/printing-press-movers.html",
+      "permanent": true
+    },
+    {
+      "source": "/ricoh-copier-shipping",
+      "destination": "/ricoh-copier-shipping.html",
+      "permanent": true
+    },
+    {
+      "source": "/sharp-copier-shipping",
+      "destination": "/sharp-copier-shipping.html",
+      "permanent": true
+    },
+    {
+      "source": "/toshiba-copier-shipping",
+      "destination": "/toshiba-copier-shipping.html",
+      "permanent": true
+    },
+    {
+      "source": "/white-glove-copier-delivery",
+      "destination": "/white-glove-copier-delivery.html",
+      "permanent": true
+    },
+    {
+      "source": "/xerox-copier-shipping",
+      "destination": "/xerox-copier-shipping.html",
+      "permanent": true
+    }
   ]
 }
